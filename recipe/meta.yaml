@@ -3,7 +3,7 @@
 
 package:
   name: r-projmgr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 63c511d5f6a5ee13c145fb9208e26abccac1c4cbee66c120405b8d2a8e6e2194
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
